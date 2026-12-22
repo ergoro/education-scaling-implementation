@@ -1,0 +1,4 @@
+treatment,schools,two_visits,paired,neither,first_only,second_only,repeat_use,ever_grouped,strict_grouped,strict_n,any_use,changed,pct_any,pct_repeat,pct_change,pct_group_repeat,pct_group_strict
+"All",134,129,103,13,16,26,48,1,1,33,90,42,87.378641,46.601942,40.776699,2.0833333,3.030303
+"TM",66,65,52,6,11,13,22,1,1,12,46,24,88.461538,42.307692,46.153846,4.5454545,8.3333333
+"TMV",68,64,51,7,5,13,26,0,0,21,44,18,86.27451,50.980392,35.294118,0,0
